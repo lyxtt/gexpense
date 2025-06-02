@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.edu.ntu.xuanly.group_expense_management",
+      "sha256_cert_fingerprints": [
+        "C8:AD:85:B0:4D:D3:22:90:FA:D0:40:F6:B1:17:6A:95:36:90:71:5F:F1:1D:12:4B:E6:4F:3F:53:56:B2:48:C0"
+      ]
+    }
+  }
+]

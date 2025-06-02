@@ -1,0 +1,2 @@
+D:/Ly/group_expense/group_expense_management/android/app/.cxx/Debug/4x5z3c5j/x86/CMakeFiles/edit_cache.dir
+D:/Ly/group_expense/group_expense_management/android/app/.cxx/Debug/4x5z3c5j/x86/CMakeFiles/rebuild_cache.dir

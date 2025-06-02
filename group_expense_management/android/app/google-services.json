@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "218424754812",
+    "project_id": "group-expense-management",
+    "storage_bucket": "group-expense-management.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218424754812:android:cb927087a72f10c8143ff9",
+        "android_client_info": {
+          "package_name": "com.edu.ntu.xuanly.group_expense_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6wX-l2UfD7HduCaHKkjK3zUE42smiH-E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,6 @@
+@QLCPN_HostAddress = http://localhost:5021
+
+GET {{QLCPN_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
